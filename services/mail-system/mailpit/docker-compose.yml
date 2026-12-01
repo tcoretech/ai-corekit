@@ -1,6 +1,6 @@
 services:
   mailpit:
-    image: axllent/mailpit:latest
+    image: axllent/mailpit:latest@sha256:1c0beb8db617aa61841cfcbb166529a6c246f606059038e3b0bf08d609fbfb3d
     container_name: mailpit
     restart: unless-stopped
     volumes:

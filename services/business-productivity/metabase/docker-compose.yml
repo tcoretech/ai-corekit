@@ -1,6 +1,6 @@
 services:
   metabase:
-    image: metabase/metabase:latest
+    image: metabase/metabase:latest@sha256:ded17382dc43fc267958010035f61b0e446cf715edc943ec3df49dd30a20e611
     container_name: metabase
     profiles:
     - metabase

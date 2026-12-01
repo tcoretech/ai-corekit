@@ -1,6 +1,6 @@
 services:
   letta:
-    image: letta/letta:latest
+    image: letta/letta:latest@sha256:be5007eccff9cd68d3f86e05d9e8a5572cd424aa7c08115f083bcf171b7d18b8
     container_name: letta
     profiles:
     - letta

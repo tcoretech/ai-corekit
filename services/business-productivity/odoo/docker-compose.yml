@@ -1,6 +1,6 @@
 services:
   odoo:
-    image: odoo:18.0
+    image: odoo:18.0@sha256:364b17dfcf0019c9e5c7e1754a56b36c748f2907b38bc2209ce0d3d88e371c35
     container_name: odoo
     profiles:
     - odoo
@@ -28,7 +28,7 @@ services:
       timeout: 10s
       retries: 3
   odoo-schema-init:
-    image: odoo:18.0
+    image: odoo:18.0@sha256:364b17dfcf0019c9e5c7e1754a56b36c748f2907b38bc2209ce0d3d88e371c35
     container_name: odoo-schema-init
     profiles:
     - odoo

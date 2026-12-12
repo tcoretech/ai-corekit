@@ -1,6 +1,6 @@
 services:
   snappymail:
-    image: djmaze/snappymail:latest
+    image: djmaze/snappymail:latest@sha256:9f23968311704e12d90d2c78bcbcc58e54084cef66df4f7f8d3a5664b5c7e175
     container_name: snappymail
     profiles:
     - snappymail

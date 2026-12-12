@@ -1,6 +1,6 @@
 services:
   twenty-crm:
-    image: twentycrm/twenty:latest
+    image: twentycrm/twenty:latest@sha256:3659a3aff843cd007108a8b23b7b5d22a4acd7c8590c4d24e3d4d5faf854fe56
     container_name: twenty-crm
     profiles:
     - twenty-crm
@@ -32,7 +32,7 @@ services:
       retries: 5
       start_period: 60s
   twenty-redis:
-    image: redis:7-alpine
+    image: redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
     container_name: twenty-redis
     env_file:
       - .env

@@ -1,6 +1,6 @@
 services:
   cadvisor:
-    image: gcr.io/cadvisor/cadvisor:latest
+    image: gcr.io/cadvisor/cadvisor:latest@sha256:3de2bd5203120b866d74a9b283b2ffb8ec382fbf9dc321814700c6ea6f44ec57
     container_name: cadvisor
     env_file:
       - .env
@@ -15,7 +15,7 @@ services:
     expose:
     - 8080
   node-exporter:
-    image: prom/node-exporter:latest
+    image: prom/node-exporter:latest@sha256:7296504d4ada44b7d7ab4431e27e9f9900d8488f8d55842f4b12ae2704e16dfe
     container_name: node-exporter
     env_file:
       - .env
@@ -33,7 +33,7 @@ services:
     expose:
     - 9100
   prometheus:
-    image: prom/prometheus:latest
+    image: prom/prometheus:latest@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c
     container_name: prometheus
     env_file:
       - .env
@@ -46,7 +46,7 @@ services:
     extra_hosts:
     - host.docker.internal:host-gateway
   grafana:
-    image: grafana/grafana:latest
+    image: grafana/grafana:latest@sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2
     container_name: grafana
     profiles:
     - monitoring

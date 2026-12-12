@@ -1,6 +1,6 @@
 services:
   paperless-ai:
-    image: clusterzx/paperless-ai:latest
+    image: clusterzx/paperless-ai:latest@sha256:351c6805540b348b688327d5299c8dc96c510e58edb4333c49f14d6ebce2d38c
     container_name: paperless-ai
     profiles:
     - paperless-ai
@@ -28,7 +28,7 @@ services:
       timeout: 10s
       retries: 5
   paperless-gpt:
-    image: ghcr.io/icereed/paperless-gpt:latest
+    image: ghcr.io/icereed/paperless-gpt:latest@sha256:d668941a829552cc0eddbc7c22506b3480dfbf61bd0d6eae881ad9fcfe2de70c
     container_name: paperless-gpt
     profiles:
     - paperless-ai

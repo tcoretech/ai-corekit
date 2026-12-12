@@ -61,7 +61,7 @@ services:
     volumes:
     - outline_minio_data:/data
   outline-postgres:
-    image: postgres:17-alpine
+    image: postgres:17-alpine@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67
     container_name: outline-postgres
     profiles:
     - outline
@@ -82,7 +82,7 @@ services:
       timeout: 10s
       retries: 3
   outline-redis:
-    image: redis:7-alpine
+    image: redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
     container_name: outline-redis
     env_file:
       - .env
@@ -92,7 +92,7 @@ services:
     volumes:
     - outline_redis_data:/data
   dex:
-    image: ghcr.io/dexidp/dex:v2.37.0
+    image: ghcr.io/dexidp/dex:v2.37.0@sha256:f579d00721b0d842328c43a562f50343c54b0048ef2d58d6b54e750c21fc7938
     container_name: dex
     profiles:
     - outline

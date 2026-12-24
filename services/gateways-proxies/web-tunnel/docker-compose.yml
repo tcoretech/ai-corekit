@@ -6,6 +6,9 @@ services:
     - web-tunnel
     restart: always
     command: tunnel --no-autoupdate run
+    networks:
+      - default
+      - apps
     env_file:
       - .env
     environment:
@@ -36,3 +39,13 @@ services:
       interval: 30s
       timeout: 30s
       retries: 3
+
+# Public apps can sit on this network instead of the default one, so the tunnel
+# reaches them while they cannot reach the rest of the project. prepare.sh
+# creates it; AutoBuilder uses it when its APP_NETWORK names it.
+# Docker takes the default route from the first network by name, so a name that
+# sorts before the project's own would move the tunnel's outbound connections.
+networks:
+  apps:
+    name: ${APP_NETWORK:-public-apps}
+    external: true

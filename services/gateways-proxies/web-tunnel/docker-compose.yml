@@ -1,6 +1,6 @@
 services:
   web-tunnel:
-    image: cloudflare/cloudflared:latest
+    image: cloudflare/cloudflared:latest@sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4
     container_name: web-tunnel
     profiles:
     - web-tunnel

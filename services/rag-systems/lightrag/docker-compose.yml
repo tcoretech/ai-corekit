@@ -1,6 +1,6 @@
 services:
   lightrag:
-    image: ghcr.io/hkuds/lightrag:latest
+    image: ghcr.io/hkuds/lightrag:latest@sha256:a7c3b98cd3f46a63c339d186b52d2048661b5de0c1297637b414119633d6248c
     container_name: lightrag
     profiles:
     - lightrag

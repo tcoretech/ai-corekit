@@ -1,6 +1,6 @@
 services:
   docuseal:
-    image: docuseal/docuseal:latest
+    image: docuseal/docuseal:latest@sha256:50775ac082f1abcea36460c52a88a7bf7fab3624c47cf74acb9754699f65c0dd
     container_name: docuseal
     profiles:
     - docuseal
@@ -15,7 +15,7 @@ services:
     volumes:
     - docuseal_data:/data
   docuseal-db:
-    image: postgres:17-alpine
+    image: postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
     container_name: docuseal-db
     profiles:
     - docuseal

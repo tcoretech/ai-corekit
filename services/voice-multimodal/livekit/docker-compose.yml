@@ -1,6 +1,6 @@
 services:
   livekit-server:
-    image: livekit/livekit-server:latest
+    image: livekit/livekit-server:latest@sha256:d5156d09b1053fd51a11d4cb568031185813044ea6a93a19363705fa270b1b3c
     container_name: livekit-server
     profiles:
     - livekit
@@ -31,7 +31,7 @@ services:
       timeout: 10s
       retries: 5
   livekit-agents:
-    image: python:3.11-slim
+    image: python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
     container_name: livekit-agents
     profiles:
     - livekit

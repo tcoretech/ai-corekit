@@ -1,6 +1,6 @@
 services:
   python-runner:
-    image: python:3.11-slim
+    image: python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
     container_name: python-runner
     env_file:
       - .env

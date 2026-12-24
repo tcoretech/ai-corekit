@@ -1,6 +1,6 @@
 services:
   gitea:
-    image: gitea/gitea:latest
+    image: gitea/gitea:latest@sha256:619803f3608fee9d3689e7747343f09ca341230a0c32122740802609b097fa3d
     container_name: gitea
     profiles:
     - gitea
@@ -24,7 +24,7 @@ services:
     - /etc/timezone:/etc/timezone:ro
     - /etc/localtime:/etc/localtime:ro
   gitea-db:
-    image: postgres:17-alpine
+    image: postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
     container_name: gitea-db
     profiles:
     - gitea

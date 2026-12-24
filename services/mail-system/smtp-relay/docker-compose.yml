@@ -1,6 +1,6 @@
 services:
   smtp-relay:
-    image: alpine/socat
+    image: alpine/socat@sha256:9377a8c05fe81402d2f68885eb417d485c02c1456b9ca6b8b60ce09064252908
     container_name: smtp-relay
     env_file:
       - .env

@@ -1,6 +1,6 @@
 services:
   leantime:
-    image: leantime/leantime:latest
+    image: leantime/leantime:latest@sha256:7cb1bffb6e1e7fc28114a75fd05b647d5c9e136bc315dd9a54b446354fff32be
     container_name: leantime
     profiles:
     - leantime

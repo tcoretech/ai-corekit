@@ -1,6 +1,6 @@
 services:
   opennotebook:
-    image: lfnovo/open_notebook:v1-latest-single
+    image: lfnovo/open_notebook:v1-latest-single@sha256:591401c6ac9c78cef607baddab4bf7e13dfeb25bede7538bb69b501989524667
     container_name: opennotebook
     profiles:
     - opennotebook
